@@ -50,6 +50,7 @@ def url(identifier, name):
 
 def base_title(name):
     t = re.sub(r"(\.ia)?\.mp4$", "", name)
+    t = re.sub(r"\s*\([^)]*,[^)]*\)\s*(?=\()", " ", t)  # "X (Bosko, Honey)(1932)" is the same short as "X (1932)"
     return t.replace("_", " ").replace("-", " ").strip() if "(" not in t else t
 
 

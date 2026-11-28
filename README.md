@@ -36,7 +36,8 @@ up over ADB: turn off the bloat apps and swap the home screen.
 3. Commit and push. The TV picks up the new `channels.json` from GitHub the next time the app opens.
    No reinstall needed.
 
-Cartoons were picked for kids: shorts with racist caricatures or wartime propaganda are left out.
+Looney Tunes plays every original public-domain short as first released, including ones with racist caricatures
+and wartime propaganda of their time. Later colorized and redrawn versions are skipped.
 
 **Your own files:** add an entry like `{"url": "http://192.168.1.4:8000/ducktales-01.mp4", "title": "DuckTales",
 "dur": 1320}` to a channel's `sources`. The URL can be any MP4 on a computer at home that stays on

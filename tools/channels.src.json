@@ -1,17 +1,27 @@
 {
-  "_comment": "Hand-picked channel list. Run: python3 tools/make_channels.py  -> writes channels.json (+ the copy bundled in the app). Every item here is public domain on the Internet Archive. Picked for kids: shorts with racist caricatures or wartime propaganda are left out on purpose.",
+  "_comment": "Hand-picked channel list. Run: python3 tools/make_channels.py  -> writes channels.json (+ the copy bundled in the app). Every item here is public domain on the Internet Archive. Looney Tunes plays every original public-domain short as released, including ones with racist caricatures and wartime propaganda; later colorized or redrawn versions are skipped.",
   "epoch": "2026-01-01T00:00:00Z",
   "channels": [
     {
       "number": 1,
       "name": "Saturday Morning",
-      "mix": [2, 3, 4, 5, 6]
+      "mix": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "number": 2,
       "name": "Popeye",
       "sources": [
-        { "ia": "popeye-pubdomain", "all": true, "prefix": "Popeye: " }
+        {
+          "ia": "popeye-pubdomain",
+          "all": true,
+          "prefix": "Popeye: "
+        }
       ]
     },
     {
@@ -20,21 +30,7 @@
       "sources": [
         {
           "ia": "ltmm-publicdomain",
-          "titles": [
-            "A Corny Concerto (1943)", "A Tale of Two Kitties (1942)", "Case of the Missing Hare (1942)",
-            "Daffy Duck and the Dinosaur (1939)", "Falling Hare (1943)", "The Wabbit Who Came To Supper (1942)",
-            "The Wacky Wabbit (1942)", "Porky Pig's Feat (1943)", "Pigs in a Polka (1943)",
-            "The Dover Boys At Pimento University or The Rivals of Roquefort Hall (1942)",
-            "To Duck Or Not To Duck (1943)", "Hollywood Capers (1935)", "The Sheepish Wolf (1942)",
-            "The Impatient Patient (1942)", "Porky's Pooch (1941)", "Porky's Bear Facts (1941)",
-            "Porky's Railroad (1937)", "Porky's Prize Pony (1941)", "Porky's Cafe (1942)",
-            "Porky's Pastry Pirates (1942)", "Prest-O Change-O (1939)", "Puss N' Booty (1943)",
-            "Robin Hood Makes Good (1939)", "Gopher Goofy (1942)", "Hop and Go (1943)", "Ding Dog Daddy (1942)",
-            "Farm Frolics (1941)", "Fox Pop (1942)", "Joe Glow, the Firefly (1941)", "Notes to You (1941)",
-            "The Haunted Mouse (1941)", "The Henpecked Duck (1941)", "Westward Whoa (1936)",
-            "I Wanna Be a Sailor (1937)", "Gold Rush Daze (1939)", "Hamateur Night (1939)",
-            "A Day at the Zoo (1939)", "A Coy Decoy (1941)"
-          ]
+          "all": true
         }
       ]
     },
@@ -42,43 +38,183 @@
       "number": 4,
       "name": "Superman",
       "sources": [
-        { "ia": "superman_the_mad_scientist" }, { "ia": "superman_the_mechanical_monsters" },
-        { "ia": "superman_billion_dollar_limited" }, { "ia": "superman_arctic_giant" },
-        { "ia": "superman_bulleteers" }, { "ia": "Superman_The_Magnetic_Telescope" },
-        { "ia": "superman_electric_earthquake" }, { "ia": "superman_the_volcano" },
-        { "ia": "superman_terror_on_the_midway" }, { "ia": "superman_destruction_inc" },
-        { "ia": "superman_the_man_of_steele" }, { "ia": "superman_underground_world" }
+        {
+          "ia": "superman_the_mad_scientist"
+        },
+        {
+          "ia": "superman_the_mechanical_monsters"
+        },
+        {
+          "ia": "superman_billion_dollar_limited"
+        },
+        {
+          "ia": "superman_arctic_giant"
+        },
+        {
+          "ia": "superman_bulleteers"
+        },
+        {
+          "ia": "Superman_The_Magnetic_Telescope"
+        },
+        {
+          "ia": "superman_electric_earthquake"
+        },
+        {
+          "ia": "superman_the_volcano"
+        },
+        {
+          "ia": "superman_terror_on_the_midway"
+        },
+        {
+          "ia": "superman_destruction_inc"
+        },
+        {
+          "ia": "superman_the_man_of_steele"
+        },
+        {
+          "ia": "superman_underground_world"
+        }
       ]
     },
     {
       "number": 5,
       "name": "Betty Boop",
       "sources": [
-        { "ia": "bb_snow_white" }, { "ia": "bb_and_grampy" }, { "ia": "bb_rise_to_fame" },
-        { "ia": "bb_and_the_little_king" }, { "ia": "bb_be_human" }, { "ia": "bb_betty_in_blunderland" },
-        { "ia": "bb_chess_nuts" }, { "ia": "bb_happy_you" }, { "ia": "bb_stop_that_noise" },
-        { "ia": "bb_musical_mountaineers" }, { "ia": "bb_house_cleaning_blues" },
-        { "ia": "Betty_Boop_Training_Pigeons_1936" }, { "ia": "Betty_Boop_Judge_For_a_Day_1935" },
-        { "ia": "Betty_Boop_and_Little_Jimmy_1936" }, { "ia": "Betty_Boops_Crazy_Inventions_1933" },
-        { "ia": "bb_not_now" }, { "ia": "bb_swat_the_fly" }, { "ia": "bb_parade_of_the_wooden_soldiers" },
-        { "ia": "bb_morning_noon_and_night" }, { "ia": "Betty_Boop_A_Song_a_Day_1936" },
-        { "ia": "bb_the_impractical_joker" }, { "ia": "Betty_Boop_The_Scared_Crows_1939" },
-        { "ia": "Betty_Boop_Baby_Be_Good_1935" }, { "ia": "Betty_Boop_with_Henry_1935" },
-        { "ia": "Betty_Boop_Mother_Goose_Land_1933" }, { "ia": "Betty_Boop_The_Candid_Candidate_1937" },
-        { "ia": "Betty_Boop_More_Pep_1936" }
+        {
+          "ia": "bb_snow_white"
+        },
+        {
+          "ia": "bb_and_grampy"
+        },
+        {
+          "ia": "bb_rise_to_fame"
+        },
+        {
+          "ia": "bb_and_the_little_king"
+        },
+        {
+          "ia": "bb_be_human"
+        },
+        {
+          "ia": "bb_betty_in_blunderland"
+        },
+        {
+          "ia": "bb_chess_nuts"
+        },
+        {
+          "ia": "bb_happy_you"
+        },
+        {
+          "ia": "bb_stop_that_noise"
+        },
+        {
+          "ia": "bb_musical_mountaineers"
+        },
+        {
+          "ia": "bb_house_cleaning_blues"
+        },
+        {
+          "ia": "Betty_Boop_Training_Pigeons_1936"
+        },
+        {
+          "ia": "Betty_Boop_Judge_For_a_Day_1935"
+        },
+        {
+          "ia": "Betty_Boop_and_Little_Jimmy_1936"
+        },
+        {
+          "ia": "Betty_Boops_Crazy_Inventions_1933"
+        },
+        {
+          "ia": "bb_not_now"
+        },
+        {
+          "ia": "bb_swat_the_fly"
+        },
+        {
+          "ia": "bb_parade_of_the_wooden_soldiers"
+        },
+        {
+          "ia": "bb_morning_noon_and_night"
+        },
+        {
+          "ia": "Betty_Boop_A_Song_a_Day_1936"
+        },
+        {
+          "ia": "bb_the_impractical_joker"
+        },
+        {
+          "ia": "Betty_Boop_The_Scared_Crows_1939"
+        },
+        {
+          "ia": "Betty_Boop_Baby_Be_Good_1935"
+        },
+        {
+          "ia": "Betty_Boop_with_Henry_1935"
+        },
+        {
+          "ia": "Betty_Boop_Mother_Goose_Land_1933"
+        },
+        {
+          "ia": "Betty_Boop_The_Candid_Candidate_1937"
+        },
+        {
+          "ia": "Betty_Boop_More_Pep_1936"
+        }
       ]
     },
     {
       "number": 6,
       "name": "Toon Town",
       "sources": [
-        { "ia": "noveltoon_casper_tfg_theres_good_boos_tonight" }, { "ia": "noveltoon_naughty_but_nice" },
-        { "ia": "noveltoon_the_stupidstitious_cat" }, { "ia": "little_audry_goofy_goofy_gander" },
-        { "ia": "little_lulu_bargain_counter_attack" }, { "ia": "felix_the_cat_the_goos_that_laid_the_golden_egg" },
-        { "ia": "Felix_BoldKingCole" }, { "ia": "Felix_NeptuneNonsense" }, { "ia": "woody_woodpecker_pantry_panic" },
-        { "ia": "mighty_mouse_wolf_wolf" }, { "ia": "the_cobweb_hotel" }, { "ia": "gabby_alls_well" },
-        { "ia": "hectors_hectic_life" }, { "ia": "the_talking_magpies" }, { "ia": "JackFrost_" },
-        { "ia": "mother_goose_little_miss_muffet" }
+        {
+          "ia": "noveltoon_casper_tfg_theres_good_boos_tonight"
+        },
+        {
+          "ia": "noveltoon_naughty_but_nice"
+        },
+        {
+          "ia": "noveltoon_the_stupidstitious_cat"
+        },
+        {
+          "ia": "little_audry_goofy_goofy_gander"
+        },
+        {
+          "ia": "little_lulu_bargain_counter_attack"
+        },
+        {
+          "ia": "felix_the_cat_the_goos_that_laid_the_golden_egg"
+        },
+        {
+          "ia": "Felix_BoldKingCole"
+        },
+        {
+          "ia": "Felix_NeptuneNonsense"
+        },
+        {
+          "ia": "woody_woodpecker_pantry_panic"
+        },
+        {
+          "ia": "mighty_mouse_wolf_wolf"
+        },
+        {
+          "ia": "the_cobweb_hotel"
+        },
+        {
+          "ia": "gabby_alls_well"
+        },
+        {
+          "ia": "hectors_hectic_life"
+        },
+        {
+          "ia": "the_talking_magpies"
+        },
+        {
+          "ia": "JackFrost_"
+        },
+        {
+          "ia": "mother_goose_little_miss_muffet"
+        }
       ]
     }
   ]
