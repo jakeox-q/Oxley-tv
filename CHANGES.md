@@ -10,7 +10,12 @@ Network: 192.168.1.2 (Wi-Fi MAC 04:f4:d8:8b:2d:19). Applied 28 Nov 2026.
 
 ## Oxley TV app
 - Installed `au.oxley.tv` (built from `app/`), the retro cartoon channel app.
-- Home screen apps: Oxley TV, Netflix, YouTube, Prime Video.
+- Home screen apps: BackWhen TV, Oxley TV, Netflix, YouTube, Prime Video.
+
+## BackWhen TV
+- Sideloaded [BackWhen TV](https://www.backwhentv.com/) 1.96 (`stream.backwhen`) from backwhentv.com/get.
+  Retro 90s cable TV with a channel guide. It updates itself (OK-hold in the guide when it says UPDATE READY).
+  Remove with `adb uninstall stream.backwhen`.
 
 ## Turned off (not deleted)
 | App | Package |
