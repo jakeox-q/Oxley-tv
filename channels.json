@@ -1,0 +1,1182 @@
+{
+ "version": 1,
+ "epoch": 1767225600,
+ "channels": [
+  {
+   "number": 1,
+   "name": "Saturday Morning",
+   "items": [
+    {
+     "title": "Superman: Terror on the Midway",
+     "url": "https://archive.org/download/superman_terror_on_the_midway/Superman-09-Terror_on_the_Midway_512kb.mp4",
+     "dur": 481.36
+    },
+    {
+     "title": "Betty Boop: Betty in Blunderland",
+     "url": "https://archive.org/download/bb_betty_in_blunderland/bb_betty_in_blunderland_512kb.mp4",
+     "dur": 393.49
+    },
+    {
+     "title": "Betty Boop: Chess Nuts",
+     "url": "https://archive.org/download/bb_chess_nuts/bb_chess_nuts_512kb.mp4",
+     "dur": 371.52
+    },
+    {
+     "title": "Popeye: A Date to Skate",
+     "url": "https://archive.org/download/popeye-pubdomain/A_Date_to_Skate.mp4",
+     "dur": 430.68
+    },
+    {
+     "title": "Hector's Hectic Life",
+     "url": "https://archive.org/download/hectors_hectic_life/hectors_hectic_life_512kb.mp4",
+     "dur": 388.49
+    },
+    {
+     "title": "Popeye: Private Eye Popeye",
+     "url": "https://archive.org/download/popeye-pubdomain/Private_Eye_Popeye.mp4",
+     "dur": 392.94
+    },
+    {
+     "title": "Betty Boop: The Candid Candidate",
+     "url": "https://archive.org/download/Betty_Boop_The_Candid_Candidate_1937/The_Candid_Candidate_1937_512kb.mp4",
+     "dur": 363.2
+    },
+    {
+     "title": "Betty Boop with Henry, the Funniest Living American",
+     "url": "https://archive.org/download/Betty_Boop_with_Henry_1935/Betty_Boop_with_Henry_1935_512kb.mp4",
+     "dur": 407.44
+    },
+    {
+     "title": "Betty Boop: Snow White",
+     "url": "https://archive.org/download/bb_snow_white/bb_snow_white_512kb.mp4",
+     "dur": 424.08
+    },
+    {
+     "title": "Popeye: Patriotic Popeye",
+     "url": "https://archive.org/download/popeye-pubdomain/Patriotic_Popeye.mp4",
+     "dur": 365.01
+    },
+    {
+     "title": "Superman: The Mechanical Monsters",
+     "url": "https://archive.org/download/superman_the_mechanical_monsters/superman_the_mechanical_monsters_512kb.mp4",
+     "dur": 614.88
+    },
+    {
+     "title": "Hop and Go (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Hop%20and%20Go%20%281943%29.mp4",
+     "dur": 431.7
+    },
+    {
+     "title": "Betty Boop: The Impractical Joker",
+     "url": "https://archive.org/download/bb_the_impractical_joker/bb_the_impractical_joker_512kb.mp4",
+     "dur": 372.27
+    },
+    {
+     "title": "Betty Boop: Swat The Fly",
+     "url": "https://archive.org/download/bb_swat_the_fly/bb_swat_that_fly_512kb.mp4",
+     "dur": 327.43
+    },
+    {
+     "title": "A Corny Concerto (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/A%20Corny%20Concerto%20%281943%29.ia.mp4",
+     "dur": 476.86
+    },
+    {
+     "title": "Westward Whoa (1936)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Westward%20Whoa%20%281936%29.ia.mp4",
+     "dur": 439.15
+    },
+    {
+     "title": "Joe Glow, the Firefly (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Joe%20Glow%2C%20the%20Firefly%20%281941%29.mp4",
+     "dur": 404.68
+    },
+    {
+     "title": "Popeye: A Haul in One",
+     "url": "https://archive.org/download/popeye-pubdomain/A_Haul_in_One.mp4",
+     "dur": 361.11
+    },
+    {
+     "title": "Popeye: Out to Punch",
+     "url": "https://archive.org/download/popeye-pubdomain/Out_to_Punch.mp4",
+     "dur": 369.09
+    },
+    {
+     "title": "Betty Boop and Little Jimmy",
+     "url": "https://archive.org/download/Betty_Boop_and_Little_Jimmy_1936/Betty_Boop_and_Little_Jimmy_1936_512kb.mp4",
+     "dur": 337.47
+    },
+    {
+     "title": "Popeye: Bride and Gloom",
+     "url": "https://archive.org/download/popeye-pubdomain/Bride-and-Gloom.mp4",
+     "dur": 372.71
+    },
+    {
+     "title": "Popeye: Assualt and Flattery",
+     "url": "https://archive.org/download/popeye-pubdomain/Assualt-and-Flattery.mp4",
+     "dur": 386.84
+    },
+    {
+     "title": "Prest-O Change-O (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Prest-O%20Change-O%20%281939%29.ia.mp4",
+     "dur": 425.52
+    },
+    {
+     "title": "Little Lulu: Bargain Counter Attack",
+     "url": "https://archive.org/download/little_lulu_bargain_counter_attack/little_lulu_bargain_counter_attack_512kb.mp4",
+     "dur": 454.35
+    },
+    {
+     "title": "Porky's Pastry Pirates (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Pastry%20Pirates%20%281942%29.ia.mp4",
+     "dur": 406.12
+    },
+    {
+     "title": "Farm Frolics (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Farm%20Frolics%20%281941%29.ia.mp4",
+     "dur": 491.59
+    },
+    {
+     "title": "Daffy Duck and the Dinosaur (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Daffy%20Duck%20and%20the%20Dinosaur%20%281939%29.ia.mp4",
+     "dur": 466.57
+    },
+    {
+     "title": "The Dover Boys At Pimento University or The Rivals of Roquefort Hall (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Dover%20Boys%20At%20Pimento%20University%20or%20The%20Rivals%20of%20Roquefort%20Hall%20%281942%29.ia.mp4",
+     "dur": 538.64
+    },
+    {
+     "title": "Betty Boop And Grampy",
+     "url": "https://archive.org/download/bb_and_grampy/bb_and_grampy_512kb.mp4",
+     "dur": 418.59
+    },
+    {
+     "title": "Noveltoon: The Stupidstitious Cat",
+     "url": "https://archive.org/download/noveltoon_the_stupidstitious_cat/noveltoon_the_stupidstitious_cat_512kb.mp4",
+     "dur": 379.71
+    },
+    {
+     "title": "The Sheepish Wolf (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Sheepish%20Wolf%20%281942%29.mp4",
+     "dur": 439.39
+    },
+    {
+     "title": "Betty Boop: Be Human",
+     "url": "https://archive.org/download/bb_be_human/bb_be_human_512kb.mp4",
+     "dur": 388.54
+    },
+    {
+     "title": "Noveltoon: Naughty But Mice",
+     "url": "https://archive.org/download/noveltoon_naughty_but_nice/noveltoon_naughty_but_nice_512kb.mp4",
+     "dur": 403.54
+    },
+    {
+     "title": "Betty Boop: Training Pigeons",
+     "url": "https://archive.org/download/Betty_Boop_Training_Pigeons_1936/Betty_Boop_Training_Pigeons_1936_512kb.mp4",
+     "dur": 387.95
+    },
+    {
+     "title": "Jack Frost",
+     "url": "https://archive.org/download/JackFrost_/JackFrost_512kb.mp4",
+     "dur": 511.39
+    },
+    {
+     "title": "A Tale of Two Kitties (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/A%20Tale%20of%20Two%20Kitties%20%281942%29.ia.mp4",
+     "dur": 397.39
+    },
+    {
+     "title": "Superman: The Mad Scientist",
+     "url": "https://archive.org/download/superman_the_mad_scientist/Superman-01-The_Mad_Scientist_512kb.mp4",
+     "dur": 613.01
+    },
+    {
+     "title": "Porky's Cafe (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Cafe%20%281942%29.ia.mp4",
+     "dur": 395.31
+    },
+    {
+     "title": "Betty Boop: Morning, Noon And Night",
+     "url": "https://archive.org/download/bb_morning_noon_and_night/bb_morning_noon_and_night_512kb.mp4",
+     "dur": 452.03
+    },
+    {
+     "title": "The Henpecked Duck (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Henpecked%20Duck%20%281941%29.ia.mp4",
+     "dur": 443.99
+    },
+    {
+     "title": "Superman: Destruction Inc.",
+     "url": "https://archive.org/download/superman_destruction_inc/Superman-13-Destruction_Inc_512kb.mp4",
+     "dur": 499.25
+    },
+    {
+     "title": "Mighty Mouse: Wolf! Wolf!",
+     "url": "https://archive.org/download/mighty_mouse_wolf_wolf/mighty_mouse_wolf_wolf_512kb.mp4",
+     "dur": 371.77
+    },
+    {
+     "title": "Popeye: Aladdin and His Wonderful Lamp",
+     "url": "https://archive.org/download/popeye-pubdomain/Aladdin-and-His-Wonderful-Lamp.mp4",
+     "dur": 1306.28
+    },
+    {
+     "title": "The Talking Magpies",
+     "url": "https://archive.org/download/the_talking_magpies/the_talking_magpies_512kb.mp4",
+     "dur": 392.59
+    },
+    {
+     "title": "I Wanna Be a Sailor (1937)",
+     "url": "https://archive.org/download/ltmm-publicdomain/I%20Wanna%20Be%20a%20Sailor%20%281937%29.ia.mp4",
+     "dur": 418.6
+    },
+    {
+     "title": "Notes to You (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Notes%20to%20You%20%281941%29.ia.mp4",
+     "dur": 432.87
+    },
+    {
+     "title": "Betty Boop: Mother Goose Land",
+     "url": "https://archive.org/download/Betty_Boop_Mother_Goose_Land_1933/Betty_Boop_Mother_Goose_Land_1933_512kb.mp4",
+     "dur": 407.17
+    },
+    {
+     "title": "Mother Goose: Little Miss Muffet",
+     "url": "https://archive.org/download/mother_goose_little_miss_muffet/mother_goose_little_miss_muffet_512kb.mp4",
+     "dur": 122.55
+    },
+    {
+     "title": "The Wacky Wabbit (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Wacky%20Wabbit%20%281942%29.ia.mp4",
+     "dur": 441.68
+    },
+    {
+     "title": "Betty Boop: Baby Be Good",
+     "url": "https://archive.org/download/Betty_Boop_Baby_Be_Good_1935/Betty_Boop_Baby_Be_Good_1935_512kb.mp4",
+     "dur": 463.36
+    },
+    {
+     "title": "The Wabbit Who Came To Supper (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Wabbit%20Who%20Came%20To%20Supper%20%281942%29.ia.mp4",
+     "dur": 486.89
+    },
+    {
+     "title": "Porky's Prize Pony (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Prize%20Pony%20%281941%29.ia.mp4",
+     "dur": 441.11
+    },
+    {
+     "title": "Popeye: Customers Wanted",
+     "url": "https://archive.org/download/popeye-pubdomain/Customers-Wanted.mp4",
+     "dur": 431.04
+    },
+    {
+     "title": "Popeye: Spooky Swabs",
+     "url": "https://archive.org/download/popeye-pubdomain/Spooky_Swabs.mp4",
+     "dur": 364.37
+    },
+    {
+     "title": "Porky Pig's Feat (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%20Pig%27s%20Feat%20%281943%29.ia.mp4",
+     "dur": 518.38
+    },
+    {
+     "title": "Betty Boop: The Scared Crows",
+     "url": "https://archive.org/download/Betty_Boop_The_Scared_Crows_1939/Betty_Boop_The_Scared_Crows_1939_512kb.mp4",
+     "dur": 355.49
+    },
+    {
+     "title": "Popeye: Parlez Vous Woo",
+     "url": "https://archive.org/download/popeye-pubdomain/Parlez_Vous_Woo.mp4",
+     "dur": 372.29
+    },
+    {
+     "title": "Popeye for President",
+     "url": "https://archive.org/download/popeye-pubdomain/Popeye_for_President.mp4",
+     "dur": 369.05
+    },
+    {
+     "title": "Puss N' Booty (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Puss%20N%27%20Booty%20%281943%29.ia.mp4",
+     "dur": 442.92
+    },
+    {
+     "title": "Superman: The Underground World",
+     "url": "https://archive.org/download/superman_underground_world/Superman-16-The_Underground_World_512kb.mp4",
+     "dur": 475.86
+    },
+    {
+     "title": "The Impatient Patient (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Impatient%20Patient%20%281942%29.ia.mp4",
+     "dur": 466.38
+    },
+    {
+     "title": "Superman - Volcano",
+     "url": "https://archive.org/download/superman_the_volcano/volcano.mp4",
+     "dur": 469.86
+    },
+    {
+     "title": "Felix the Cat in Neptune Nonsense",
+     "url": "https://archive.org/download/Felix_NeptuneNonsense/Felix_NeptuneNonsense_512kb.mp4",
+     "dur": 425.69
+    },
+    {
+     "title": "Falling Hare (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Falling%20Hare%20%281943%29.ia.mp4",
+     "dur": 507.44
+    },
+    {
+     "title": "Little Audry: Goofy Goofy Gander",
+     "url": "https://archive.org/download/little_audry_goofy_goofy_gander/little_audry_goofy_goofy_gander_512kb.mp4",
+     "dur": 409.58
+    },
+    {
+     "title": "Ding Dog Daddy (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Ding%20Dog%20Daddy%20%281942%29.ia.mp4",
+     "dur": 496.4
+    },
+    {
+     "title": "Porky's Bear Facts (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Bear%20Facts%20%281941%29.ia.mp4",
+     "dur": 423.44
+    },
+    {
+     "title": "Betty Boop: Judge For a Day",
+     "url": "https://archive.org/download/Betty_Boop_Judge_For_a_Day_1935/Betty_Boop_Judge_For_a_Day_1935_512kb.mp4",
+     "dur": 453.19
+    },
+    {
+     "title": "Betty Boop's Rise To Fame",
+     "url": "https://archive.org/download/bb_rise_to_fame/bb_rise_to_fame_512kb.mp4",
+     "dur": 527.68
+    },
+    {
+     "title": "Robin Hood Makes Good (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Robin%20Hood%20Makes%20Good%20%281939%29.ia.mp4",
+     "dur": 464.65
+    },
+    {
+     "title": "Betty Boop: Happy You And Merry Me",
+     "url": "https://archive.org/download/bb_happy_you/bb_happy_you_512kb.mp4",
+     "dur": 395.16
+    },
+    {
+     "title": "Superman - Arctic Giant",
+     "url": "https://archive.org/download/superman_arctic_giant/arctic_giant.mp4",
+     "dur": 512.64
+    },
+    {
+     "title": "Felix the Cat: The Goose That Laid the Golden Egg",
+     "url": "https://archive.org/download/felix_the_cat_the_goos_that_laid_the_golden_egg/felix_the_cat_the_goos_that_laid_the_golden_egg_512kb.mp4",
+     "dur": 428.99
+    },
+    {
+     "title": "Pigs in a Polka (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Pigs%20in%20a%20Polka%20%281943%29.ia.mp4",
+     "dur": 472.84
+    },
+    {
+     "title": "To Duck Or Not To Duck (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/To%20Duck%20Or%20Not%20To%20Duck%20%281943%29.ia.mp4",
+     "dur": 397.29
+    },
+    {
+     "title": "Superman: Electric Earthquake",
+     "url": "https://archive.org/download/superman_electric_earthquake/superman_electric_earthquake_512kb.mp4",
+     "dur": 522.62
+    },
+    {
+     "title": "Betty Boop And The Little King",
+     "url": "https://archive.org/download/bb_and_the_little_king/bb_and_the_little_king_512kb.mp4",
+     "dur": 369.47
+    },
+    {
+     "title": "The Haunted Mouse (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Haunted%20Mouse%20%281941%29.ia.mp4",
+     "dur": 474.7
+    },
+    {
+     "title": "Porky's Pooch (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Pooch%20%281941%29.ia.mp4",
+     "dur": 425.96
+    },
+    {
+     "title": "Woody Woodpecker in Pantry Panic",
+     "url": "https://archive.org/download/woody_woodpecker_pantry_panic/woody_woodpecker_pantry_panic_512kb.mp4",
+     "dur": 411.51
+    },
+    {
+     "title": "Popeye: Taxi Turvy",
+     "url": "https://archive.org/download/popeye-pubdomain/Taxi-Turvy.mp4",
+     "dur": 363.14
+    },
+    {
+     "title": "Superman - Bulleteers, The",
+     "url": "https://archive.org/download/superman_bulleteers/bulleteers.mp4",
+     "dur": 477.37
+    },
+    {
+     "title": "Betty Boop: Not Now",
+     "url": "https://archive.org/download/bb_not_now/bb_not_now_512kb.mp4",
+     "dur": 384.04
+    },
+    {
+     "title": "Popeye: Fright to the Finish",
+     "url": "https://archive.org/download/popeye-pubdomain/Fright-to-the-Finish.mp4",
+     "dur": 380.16
+    },
+    {
+     "title": "Betty Boop: Stop That Noise",
+     "url": "https://archive.org/download/bb_stop_that_noise/bb_stop_that_noise_512kb.mp4",
+     "dur": 542.44
+    },
+    {
+     "title": "A Day at the Zoo (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/A%20Day%20at%20the%20Zoo%20%281939%29.ia.mp4",
+     "dur": 422.59
+    },
+    {
+     "title": "Popeye Ali Babas Forty Thieves",
+     "url": "https://archive.org/download/popeye-pubdomain/Popeye_Ali_Babas_Forty_Thieves.mp4",
+     "dur": 1043.24
+    },
+    {
+     "title": "Betty Boop: Musical Mountaineers",
+     "url": "https://archive.org/download/bb_musical_mountaineers/bb_musical_mountaineers_512kb.mp4",
+     "dur": 370.2
+    },
+    {
+     "title": "Case of the Missing Hare (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Case%20of%20the%20Missing%20Hare%20%281942%29.ia.mp4",
+     "dur": 493.36
+    },
+    {
+     "title": "Fox Pop (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Fox%20Pop%20%281942%29.ia.mp4",
+     "dur": 467.37
+    },
+    {
+     "title": "The Cobweb Hotel",
+     "url": "https://archive.org/download/the_cobweb_hotel/the_cobweb_hotel_512kb.mp4",
+     "dur": 473.04
+    },
+    {
+     "title": "Betty Boop's Crazy Inventions",
+     "url": "https://archive.org/download/Betty_Boops_Crazy_Inventions_1933/Betty_Boops_Crazy_Inventions_1933_512kb.mp4",
+     "dur": 405.27
+    },
+    {
+     "title": "Popeye: Insect to Injury",
+     "url": "https://archive.org/download/popeye-pubdomain/Insect-to-Injury.mp4",
+     "dur": 367.51
+    },
+    {
+     "title": "Betty Boop: More Pep",
+     "url": "https://archive.org/download/Betty_Boop_More_Pep_1936/Betty_Boop_More_Pep_1936_512kb.mp4",
+     "dur": 335.1
+    },
+    {
+     "title": "Gopher Goofy (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Gopher%20Goofy%20%281942%29.ia.mp4",
+     "dur": 423.92
+    },
+    {
+     "title": "A Coy Decoy (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/A%20Coy%20Decoy%20%281941%29.ia.mp4",
+     "dur": 454.5
+    },
+    {
+     "title": "Popeye: Gopher Spinach",
+     "url": "https://archive.org/download/popeye-pubdomain/Gopher-Spinach.mp4",
+     "dur": 384.47
+    },
+    {
+     "title": "Superman - Son of Krypton",
+     "url": "https://archive.org/download/superman_the_man_of_steele/superman1.mp4",
+     "dur": 613.58
+    },
+    {
+     "title": "Popeye: Ancient Fistory",
+     "url": "https://archive.org/download/popeye-pubdomain/Ancient-Fistory.mp4",
+     "dur": 418.92
+    },
+    {
+     "title": "Porky's Railroad (1937)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Railroad%20%281937%29.ia.mp4",
+     "dur": 433.42
+    },
+    {
+     "title": "Hamateur Night (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Hamateur%20Night%20%281939%29.mp4",
+     "dur": 459.36
+    },
+    {
+     "title": "Betty Boop: Parade of the Wooden Soldiers",
+     "url": "https://archive.org/download/bb_parade_of_the_wooden_soldiers/bb_parade_of_the_wooden_soldiers_512kb.mp4",
+     "dur": 480.15
+    },
+    {
+     "title": "Superman - Billion Dollar Limited",
+     "url": "https://archive.org/download/superman_billion_dollar_limited/billion_dollar_limited.mp4",
+     "dur": 505.3
+    },
+    {
+     "title": "Gold Rush Daze (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Gold%20Rush%20Daze%20%281939%29.mp4",
+     "dur": 480.31
+    },
+    {
+     "title": "Noveltoon: Caspar The Friendly Ghost in There's Good Boos Tonight",
+     "url": "https://archive.org/download/noveltoon_casper_tfg_theres_good_boos_tonight/noveltoon_casper_tfg_theres_good_boos_tonight_512kb.mp4",
+     "dur": 524.83
+    },
+    {
+     "title": "Superman The Magnetic Telescope",
+     "url": "https://archive.org/download/Superman_The_Magnetic_Telescope/Superman_The_Magnetic_Telescope_512kb.mp4",
+     "dur": 460.09
+    },
+    {
+     "title": "Popeye: Greek Mirthology",
+     "url": "https://archive.org/download/popeye-pubdomain/Greek-Mirthology.mp4",
+     "dur": 402.3
+    },
+    {
+     "title": "Hollywood Capers (1935)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Hollywood%20Capers%20%281935%29.ia.mp4",
+     "dur": 402.35
+    },
+    {
+     "title": "Popeye: Shuteye Popeye",
+     "url": "https://archive.org/download/popeye-pubdomain/Shuteye_Popeye.mp4",
+     "dur": 382.02
+    },
+    {
+     "title": "Betty Boop: A Song A Day",
+     "url": "https://archive.org/download/Betty_Boop_A_Song_a_Day_1936/Betty_Boop_A_Song_a_Day_1936_512kb.mp4",
+     "dur": 416.62
+    },
+    {
+     "title": "Felix the Cat in Bold King Cole",
+     "url": "https://archive.org/download/Felix_BoldKingCole/Felix_BoldKingCole_512kb.mp4",
+     "dur": 440.47
+    },
+    {
+     "title": "Gabby: All's Well",
+     "url": "https://archive.org/download/gabby_alls_well/gabby_alls_well_512kb.mp4",
+     "dur": 393.26
+    },
+    {
+     "title": "Betty Boop: House Cleaning Blues",
+     "url": "https://archive.org/download/bb_house_cleaning_blues/bb_house_cleaning_blues_512kb.mp4",
+     "dur": 369.3
+    },
+    {
+     "title": "Popeye: Me Musical Nephews",
+     "url": "https://archive.org/download/popeye-pubdomain/Me-Musical-Nephews.mp4",
+     "dur": 401.11
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Popeye",
+   "items": [
+    {
+     "title": "Popeye: Insect to Injury",
+     "url": "https://archive.org/download/popeye-pubdomain/Insect-to-Injury.mp4",
+     "dur": 367.51
+    },
+    {
+     "title": "Popeye: Taxi Turvy",
+     "url": "https://archive.org/download/popeye-pubdomain/Taxi-Turvy.mp4",
+     "dur": 363.14
+    },
+    {
+     "title": "Popeye: Fright to the Finish",
+     "url": "https://archive.org/download/popeye-pubdomain/Fright-to-the-Finish.mp4",
+     "dur": 380.16
+    },
+    {
+     "title": "Popeye: Gopher Spinach",
+     "url": "https://archive.org/download/popeye-pubdomain/Gopher-Spinach.mp4",
+     "dur": 384.47
+    },
+    {
+     "title": "Popeye: Patriotic Popeye",
+     "url": "https://archive.org/download/popeye-pubdomain/Patriotic_Popeye.mp4",
+     "dur": 365.01
+    },
+    {
+     "title": "Popeye: Out to Punch",
+     "url": "https://archive.org/download/popeye-pubdomain/Out_to_Punch.mp4",
+     "dur": 369.09
+    },
+    {
+     "title": "Popeye for President",
+     "url": "https://archive.org/download/popeye-pubdomain/Popeye_for_President.mp4",
+     "dur": 369.05
+    },
+    {
+     "title": "Popeye: Customers Wanted",
+     "url": "https://archive.org/download/popeye-pubdomain/Customers-Wanted.mp4",
+     "dur": 431.04
+    },
+    {
+     "title": "Popeye: Shuteye Popeye",
+     "url": "https://archive.org/download/popeye-pubdomain/Shuteye_Popeye.mp4",
+     "dur": 382.02
+    },
+    {
+     "title": "Popeye: Private Eye Popeye",
+     "url": "https://archive.org/download/popeye-pubdomain/Private_Eye_Popeye.mp4",
+     "dur": 392.94
+    },
+    {
+     "title": "Popeye: A Date to Skate",
+     "url": "https://archive.org/download/popeye-pubdomain/A_Date_to_Skate.mp4",
+     "dur": 430.68
+    },
+    {
+     "title": "Popeye: Parlez Vous Woo",
+     "url": "https://archive.org/download/popeye-pubdomain/Parlez_Vous_Woo.mp4",
+     "dur": 372.29
+    },
+    {
+     "title": "Popeye: Ancient Fistory",
+     "url": "https://archive.org/download/popeye-pubdomain/Ancient-Fistory.mp4",
+     "dur": 418.92
+    },
+    {
+     "title": "Popeye Ali Babas Forty Thieves",
+     "url": "https://archive.org/download/popeye-pubdomain/Popeye_Ali_Babas_Forty_Thieves.mp4",
+     "dur": 1043.24
+    },
+    {
+     "title": "Popeye: Assualt and Flattery",
+     "url": "https://archive.org/download/popeye-pubdomain/Assualt-and-Flattery.mp4",
+     "dur": 386.84
+    },
+    {
+     "title": "Popeye: Greek Mirthology",
+     "url": "https://archive.org/download/popeye-pubdomain/Greek-Mirthology.mp4",
+     "dur": 402.3
+    },
+    {
+     "title": "Popeye: Bride and Gloom",
+     "url": "https://archive.org/download/popeye-pubdomain/Bride-and-Gloom.mp4",
+     "dur": 372.71
+    },
+    {
+     "title": "Popeye: Me Musical Nephews",
+     "url": "https://archive.org/download/popeye-pubdomain/Me-Musical-Nephews.mp4",
+     "dur": 401.11
+    },
+    {
+     "title": "Popeye: Spooky Swabs",
+     "url": "https://archive.org/download/popeye-pubdomain/Spooky_Swabs.mp4",
+     "dur": 364.37
+    },
+    {
+     "title": "Popeye: Aladdin and His Wonderful Lamp",
+     "url": "https://archive.org/download/popeye-pubdomain/Aladdin-and-His-Wonderful-Lamp.mp4",
+     "dur": 1306.28
+    },
+    {
+     "title": "Popeye: A Haul in One",
+     "url": "https://archive.org/download/popeye-pubdomain/A_Haul_in_One.mp4",
+     "dur": 361.11
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Looney Tunes",
+   "items": [
+    {
+     "title": "The Wabbit Who Came To Supper (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Wabbit%20Who%20Came%20To%20Supper%20%281942%29.ia.mp4",
+     "dur": 486.89
+    },
+    {
+     "title": "The Dover Boys At Pimento University or The Rivals of Roquefort Hall (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Dover%20Boys%20At%20Pimento%20University%20or%20The%20Rivals%20of%20Roquefort%20Hall%20%281942%29.ia.mp4",
+     "dur": 538.64
+    },
+    {
+     "title": "Porky's Pastry Pirates (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Pastry%20Pirates%20%281942%29.ia.mp4",
+     "dur": 406.12
+    },
+    {
+     "title": "Daffy Duck and the Dinosaur (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Daffy%20Duck%20and%20the%20Dinosaur%20%281939%29.ia.mp4",
+     "dur": 466.57
+    },
+    {
+     "title": "Porky's Cafe (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Cafe%20%281942%29.ia.mp4",
+     "dur": 395.31
+    },
+    {
+     "title": "Porky's Railroad (1937)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Railroad%20%281937%29.ia.mp4",
+     "dur": 433.42
+    },
+    {
+     "title": "Porky's Pooch (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Pooch%20%281941%29.ia.mp4",
+     "dur": 425.96
+    },
+    {
+     "title": "To Duck Or Not To Duck (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/To%20Duck%20Or%20Not%20To%20Duck%20%281943%29.ia.mp4",
+     "dur": 397.29
+    },
+    {
+     "title": "Case of the Missing Hare (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Case%20of%20the%20Missing%20Hare%20%281942%29.ia.mp4",
+     "dur": 493.36
+    },
+    {
+     "title": "A Tale of Two Kitties (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/A%20Tale%20of%20Two%20Kitties%20%281942%29.ia.mp4",
+     "dur": 397.39
+    },
+    {
+     "title": "The Henpecked Duck (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Henpecked%20Duck%20%281941%29.ia.mp4",
+     "dur": 443.99
+    },
+    {
+     "title": "Hollywood Capers (1935)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Hollywood%20Capers%20%281935%29.ia.mp4",
+     "dur": 402.35
+    },
+    {
+     "title": "Hop and Go (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Hop%20and%20Go%20%281943%29.mp4",
+     "dur": 431.7
+    },
+    {
+     "title": "Fox Pop (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Fox%20Pop%20%281942%29.ia.mp4",
+     "dur": 467.37
+    },
+    {
+     "title": "The Impatient Patient (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Impatient%20Patient%20%281942%29.ia.mp4",
+     "dur": 466.38
+    },
+    {
+     "title": "Prest-O Change-O (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Prest-O%20Change-O%20%281939%29.ia.mp4",
+     "dur": 425.52
+    },
+    {
+     "title": "Ding Dog Daddy (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Ding%20Dog%20Daddy%20%281942%29.ia.mp4",
+     "dur": 496.4
+    },
+    {
+     "title": "Westward Whoa (1936)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Westward%20Whoa%20%281936%29.ia.mp4",
+     "dur": 439.15
+    },
+    {
+     "title": "The Sheepish Wolf (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Sheepish%20Wolf%20%281942%29.mp4",
+     "dur": 439.39
+    },
+    {
+     "title": "A Day at the Zoo (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/A%20Day%20at%20the%20Zoo%20%281939%29.ia.mp4",
+     "dur": 422.59
+    },
+    {
+     "title": "Puss N' Booty (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Puss%20N%27%20Booty%20%281943%29.ia.mp4",
+     "dur": 442.92
+    },
+    {
+     "title": "I Wanna Be a Sailor (1937)",
+     "url": "https://archive.org/download/ltmm-publicdomain/I%20Wanna%20Be%20a%20Sailor%20%281937%29.ia.mp4",
+     "dur": 418.6
+    },
+    {
+     "title": "Joe Glow, the Firefly (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Joe%20Glow%2C%20the%20Firefly%20%281941%29.mp4",
+     "dur": 404.68
+    },
+    {
+     "title": "Robin Hood Makes Good (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Robin%20Hood%20Makes%20Good%20%281939%29.ia.mp4",
+     "dur": 464.65
+    },
+    {
+     "title": "The Wacky Wabbit (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Wacky%20Wabbit%20%281942%29.ia.mp4",
+     "dur": 441.68
+    },
+    {
+     "title": "Porky Pig's Feat (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%20Pig%27s%20Feat%20%281943%29.ia.mp4",
+     "dur": 518.38
+    },
+    {
+     "title": "Porky's Prize Pony (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Prize%20Pony%20%281941%29.ia.mp4",
+     "dur": 441.11
+    },
+    {
+     "title": "Hamateur Night (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Hamateur%20Night%20%281939%29.mp4",
+     "dur": 459.36
+    },
+    {
+     "title": "A Coy Decoy (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/A%20Coy%20Decoy%20%281941%29.ia.mp4",
+     "dur": 454.5
+    },
+    {
+     "title": "Farm Frolics (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Farm%20Frolics%20%281941%29.ia.mp4",
+     "dur": 491.59
+    },
+    {
+     "title": "Notes to You (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Notes%20to%20You%20%281941%29.ia.mp4",
+     "dur": 432.87
+    },
+    {
+     "title": "A Corny Concerto (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/A%20Corny%20Concerto%20%281943%29.ia.mp4",
+     "dur": 476.86
+    },
+    {
+     "title": "Falling Hare (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Falling%20Hare%20%281943%29.ia.mp4",
+     "dur": 507.44
+    },
+    {
+     "title": "The Haunted Mouse (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/The%20Haunted%20Mouse%20%281941%29.ia.mp4",
+     "dur": 474.7
+    },
+    {
+     "title": "Gopher Goofy (1942)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Gopher%20Goofy%20%281942%29.ia.mp4",
+     "dur": 423.92
+    },
+    {
+     "title": "Pigs in a Polka (1943)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Pigs%20in%20a%20Polka%20%281943%29.ia.mp4",
+     "dur": 472.84
+    },
+    {
+     "title": "Gold Rush Daze (1939)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Gold%20Rush%20Daze%20%281939%29.mp4",
+     "dur": 480.31
+    },
+    {
+     "title": "Porky's Bear Facts (1941)",
+     "url": "https://archive.org/download/ltmm-publicdomain/Porky%27s%20Bear%20Facts%20%281941%29.ia.mp4",
+     "dur": 423.44
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Superman",
+   "items": [
+    {
+     "title": "Superman: The Underground World",
+     "url": "https://archive.org/download/superman_underground_world/Superman-16-The_Underground_World_512kb.mp4",
+     "dur": 475.86
+    },
+    {
+     "title": "Superman - Billion Dollar Limited",
+     "url": "https://archive.org/download/superman_billion_dollar_limited/billion_dollar_limited.mp4",
+     "dur": 505.3
+    },
+    {
+     "title": "Superman: Terror on the Midway",
+     "url": "https://archive.org/download/superman_terror_on_the_midway/Superman-09-Terror_on_the_Midway_512kb.mp4",
+     "dur": 481.36
+    },
+    {
+     "title": "Superman - Son of Krypton",
+     "url": "https://archive.org/download/superman_the_man_of_steele/superman1.mp4",
+     "dur": 613.58
+    },
+    {
+     "title": "Superman The Magnetic Telescope",
+     "url": "https://archive.org/download/Superman_The_Magnetic_Telescope/Superman_The_Magnetic_Telescope_512kb.mp4",
+     "dur": 460.09
+    },
+    {
+     "title": "Superman: The Mad Scientist",
+     "url": "https://archive.org/download/superman_the_mad_scientist/Superman-01-The_Mad_Scientist_512kb.mp4",
+     "dur": 613.01
+    },
+    {
+     "title": "Superman: Destruction Inc.",
+     "url": "https://archive.org/download/superman_destruction_inc/Superman-13-Destruction_Inc_512kb.mp4",
+     "dur": 499.25
+    },
+    {
+     "title": "Superman - Volcano",
+     "url": "https://archive.org/download/superman_the_volcano/volcano.mp4",
+     "dur": 469.86
+    },
+    {
+     "title": "Superman: Electric Earthquake",
+     "url": "https://archive.org/download/superman_electric_earthquake/superman_electric_earthquake_512kb.mp4",
+     "dur": 522.62
+    },
+    {
+     "title": "Superman: The Mechanical Monsters",
+     "url": "https://archive.org/download/superman_the_mechanical_monsters/superman_the_mechanical_monsters_512kb.mp4",
+     "dur": 614.88
+    },
+    {
+     "title": "Superman - Bulleteers, The",
+     "url": "https://archive.org/download/superman_bulleteers/bulleteers.mp4",
+     "dur": 477.37
+    },
+    {
+     "title": "Superman - Arctic Giant",
+     "url": "https://archive.org/download/superman_arctic_giant/arctic_giant.mp4",
+     "dur": 512.64
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "name": "Betty Boop",
+   "items": [
+    {
+     "title": "Betty Boop's Rise To Fame",
+     "url": "https://archive.org/download/bb_rise_to_fame/bb_rise_to_fame_512kb.mp4",
+     "dur": 527.68
+    },
+    {
+     "title": "Betty Boop: House Cleaning Blues",
+     "url": "https://archive.org/download/bb_house_cleaning_blues/bb_house_cleaning_blues_512kb.mp4",
+     "dur": 369.3
+    },
+    {
+     "title": "Betty Boop: Be Human",
+     "url": "https://archive.org/download/bb_be_human/bb_be_human_512kb.mp4",
+     "dur": 388.54
+    },
+    {
+     "title": "Betty Boop: Judge For a Day",
+     "url": "https://archive.org/download/Betty_Boop_Judge_For_a_Day_1935/Betty_Boop_Judge_For_a_Day_1935_512kb.mp4",
+     "dur": 453.19
+    },
+    {
+     "title": "Betty Boop: Musical Mountaineers",
+     "url": "https://archive.org/download/bb_musical_mountaineers/bb_musical_mountaineers_512kb.mp4",
+     "dur": 370.2
+    },
+    {
+     "title": "Betty Boop and Little Jimmy",
+     "url": "https://archive.org/download/Betty_Boop_and_Little_Jimmy_1936/Betty_Boop_and_Little_Jimmy_1936_512kb.mp4",
+     "dur": 337.47
+    },
+    {
+     "title": "Betty Boop: More Pep",
+     "url": "https://archive.org/download/Betty_Boop_More_Pep_1936/Betty_Boop_More_Pep_1936_512kb.mp4",
+     "dur": 335.1
+    },
+    {
+     "title": "Betty Boop: Mother Goose Land",
+     "url": "https://archive.org/download/Betty_Boop_Mother_Goose_Land_1933/Betty_Boop_Mother_Goose_Land_1933_512kb.mp4",
+     "dur": 407.17
+    },
+    {
+     "title": "Betty Boop: Morning, Noon And Night",
+     "url": "https://archive.org/download/bb_morning_noon_and_night/bb_morning_noon_and_night_512kb.mp4",
+     "dur": 452.03
+    },
+    {
+     "title": "Betty Boop: The Candid Candidate",
+     "url": "https://archive.org/download/Betty_Boop_The_Candid_Candidate_1937/The_Candid_Candidate_1937_512kb.mp4",
+     "dur": 363.2
+    },
+    {
+     "title": "Betty Boop: Chess Nuts",
+     "url": "https://archive.org/download/bb_chess_nuts/bb_chess_nuts_512kb.mp4",
+     "dur": 371.52
+    },
+    {
+     "title": "Betty Boop And The Little King",
+     "url": "https://archive.org/download/bb_and_the_little_king/bb_and_the_little_king_512kb.mp4",
+     "dur": 369.47
+    },
+    {
+     "title": "Betty Boop: Parade of the Wooden Soldiers",
+     "url": "https://archive.org/download/bb_parade_of_the_wooden_soldiers/bb_parade_of_the_wooden_soldiers_512kb.mp4",
+     "dur": 480.15
+    },
+    {
+     "title": "Betty Boop: Not Now",
+     "url": "https://archive.org/download/bb_not_now/bb_not_now_512kb.mp4",
+     "dur": 384.04
+    },
+    {
+     "title": "Betty Boop: The Scared Crows",
+     "url": "https://archive.org/download/Betty_Boop_The_Scared_Crows_1939/Betty_Boop_The_Scared_Crows_1939_512kb.mp4",
+     "dur": 355.49
+    },
+    {
+     "title": "Betty Boop: Betty in Blunderland",
+     "url": "https://archive.org/download/bb_betty_in_blunderland/bb_betty_in_blunderland_512kb.mp4",
+     "dur": 393.49
+    },
+    {
+     "title": "Betty Boop And Grampy",
+     "url": "https://archive.org/download/bb_and_grampy/bb_and_grampy_512kb.mp4",
+     "dur": 418.59
+    },
+    {
+     "title": "Betty Boop: Happy You And Merry Me",
+     "url": "https://archive.org/download/bb_happy_you/bb_happy_you_512kb.mp4",
+     "dur": 395.16
+    },
+    {
+     "title": "Betty Boop's Crazy Inventions",
+     "url": "https://archive.org/download/Betty_Boops_Crazy_Inventions_1933/Betty_Boops_Crazy_Inventions_1933_512kb.mp4",
+     "dur": 405.27
+    },
+    {
+     "title": "Betty Boop: Snow White",
+     "url": "https://archive.org/download/bb_snow_white/bb_snow_white_512kb.mp4",
+     "dur": 424.08
+    },
+    {
+     "title": "Betty Boop: Swat The Fly",
+     "url": "https://archive.org/download/bb_swat_the_fly/bb_swat_that_fly_512kb.mp4",
+     "dur": 327.43
+    },
+    {
+     "title": "Betty Boop: The Impractical Joker",
+     "url": "https://archive.org/download/bb_the_impractical_joker/bb_the_impractical_joker_512kb.mp4",
+     "dur": 372.27
+    },
+    {
+     "title": "Betty Boop: Baby Be Good",
+     "url": "https://archive.org/download/Betty_Boop_Baby_Be_Good_1935/Betty_Boop_Baby_Be_Good_1935_512kb.mp4",
+     "dur": 463.36
+    },
+    {
+     "title": "Betty Boop: Training Pigeons",
+     "url": "https://archive.org/download/Betty_Boop_Training_Pigeons_1936/Betty_Boop_Training_Pigeons_1936_512kb.mp4",
+     "dur": 387.95
+    },
+    {
+     "title": "Betty Boop with Henry, the Funniest Living American",
+     "url": "https://archive.org/download/Betty_Boop_with_Henry_1935/Betty_Boop_with_Henry_1935_512kb.mp4",
+     "dur": 407.44
+    },
+    {
+     "title": "Betty Boop: Stop That Noise",
+     "url": "https://archive.org/download/bb_stop_that_noise/bb_stop_that_noise_512kb.mp4",
+     "dur": 542.44
+    },
+    {
+     "title": "Betty Boop: A Song A Day",
+     "url": "https://archive.org/download/Betty_Boop_A_Song_a_Day_1936/Betty_Boop_A_Song_a_Day_1936_512kb.mp4",
+     "dur": 416.62
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "name": "Toon Town",
+   "items": [
+    {
+     "title": "The Talking Magpies",
+     "url": "https://archive.org/download/the_talking_magpies/the_talking_magpies_512kb.mp4",
+     "dur": 392.59
+    },
+    {
+     "title": "Noveltoon: Naughty But Mice",
+     "url": "https://archive.org/download/noveltoon_naughty_but_nice/noveltoon_naughty_but_nice_512kb.mp4",
+     "dur": 403.54
+    },
+    {
+     "title": "Woody Woodpecker in Pantry Panic",
+     "url": "https://archive.org/download/woody_woodpecker_pantry_panic/woody_woodpecker_pantry_panic_512kb.mp4",
+     "dur": 411.51
+    },
+    {
+     "title": "Little Audry: Goofy Goofy Gander",
+     "url": "https://archive.org/download/little_audry_goofy_goofy_gander/little_audry_goofy_goofy_gander_512kb.mp4",
+     "dur": 409.58
+    },
+    {
+     "title": "Felix the Cat in Bold King Cole",
+     "url": "https://archive.org/download/Felix_BoldKingCole/Felix_BoldKingCole_512kb.mp4",
+     "dur": 440.47
+    },
+    {
+     "title": "The Cobweb Hotel",
+     "url": "https://archive.org/download/the_cobweb_hotel/the_cobweb_hotel_512kb.mp4",
+     "dur": 473.04
+    },
+    {
+     "title": "Mighty Mouse: Wolf! Wolf!",
+     "url": "https://archive.org/download/mighty_mouse_wolf_wolf/mighty_mouse_wolf_wolf_512kb.mp4",
+     "dur": 371.77
+    },
+    {
+     "title": "Felix the Cat: The Goose That Laid the Golden Egg",
+     "url": "https://archive.org/download/felix_the_cat_the_goos_that_laid_the_golden_egg/felix_the_cat_the_goos_that_laid_the_golden_egg_512kb.mp4",
+     "dur": 428.99
+    },
+    {
+     "title": "Jack Frost",
+     "url": "https://archive.org/download/JackFrost_/JackFrost_512kb.mp4",
+     "dur": 511.39
+    },
+    {
+     "title": "Mother Goose: Little Miss Muffet",
+     "url": "https://archive.org/download/mother_goose_little_miss_muffet/mother_goose_little_miss_muffet_512kb.mp4",
+     "dur": 122.55
+    },
+    {
+     "title": "Gabby: All's Well",
+     "url": "https://archive.org/download/gabby_alls_well/gabby_alls_well_512kb.mp4",
+     "dur": 393.26
+    },
+    {
+     "title": "Noveltoon: Caspar The Friendly Ghost in There's Good Boos Tonight",
+     "url": "https://archive.org/download/noveltoon_casper_tfg_theres_good_boos_tonight/noveltoon_casper_tfg_theres_good_boos_tonight_512kb.mp4",
+     "dur": 524.83
+    },
+    {
+     "title": "Little Lulu: Bargain Counter Attack",
+     "url": "https://archive.org/download/little_lulu_bargain_counter_attack/little_lulu_bargain_counter_attack_512kb.mp4",
+     "dur": 454.35
+    },
+    {
+     "title": "Hector's Hectic Life",
+     "url": "https://archive.org/download/hectors_hectic_life/hectors_hectic_life_512kb.mp4",
+     "dur": 388.49
+    },
+    {
+     "title": "Felix the Cat in Neptune Nonsense",
+     "url": "https://archive.org/download/Felix_NeptuneNonsense/Felix_NeptuneNonsense_512kb.mp4",
+     "dur": 425.69
+    },
+    {
+     "title": "Noveltoon: The Stupidstitious Cat",
+     "url": "https://archive.org/download/noveltoon_the_stupidstitious_cat/noveltoon_the_stupidstitious_cat_512kb.mp4",
+     "dur": 379.71
+    }
+   ]
+  }
+ ]
+}
