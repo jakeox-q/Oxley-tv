@@ -22,7 +22,7 @@ up over ADB: turn off the bloat apps and swap the home screen.
 `app/` is a tiny Android TV app (25 KB, no Gradle) that plays public-domain cartoons like live TV:
 
 - **6 channels:** 1 Saturday Morning (everything mixed), 2 Popeye, 3 Looney Tunes, 4 Superman, 5 Betty Boop,
-  6 Toon Town (Casper, Felix, Woody Woodpecker, Mighty Mouse and friends). 114 cartoons, streamed from the
+  6 Toon Town (Casper, Felix, Woody Woodpecker, Mighty Mouse and friends). 215 cartoons, streamed from the
   Internet Archive.
 - **No skipping:** what's on depends only on the clock, so turning it on lands you mid-show. Pause, rewind and
   fast-forward just show what's on.
@@ -36,8 +36,8 @@ up over ADB: turn off the bloat apps and swap the home screen.
 3. Commit and push. The TV picks up the new `channels.json` from GitHub the next time the app opens.
    No reinstall needed.
 
-Looney Tunes plays every original public-domain short as first released, including ones with racist caricatures
-and wartime propaganda of their time. Later colorized and redrawn versions are skipped.
+Every channel plays the original shorts as first released, including ones with racist caricatures and wartime
+propaganda of their time. Later colorized and redrawn versions are skipped.
 
 **Your own files:** add an entry like `{"url": "http://192.168.1.4:8000/ducktales-01.mp4", "title": "DuckTales",
 "dur": 1320}` to a channel's `sources`. The URL can be any MP4 on a computer at home that stays on

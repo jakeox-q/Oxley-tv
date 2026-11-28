@@ -1,5 +1,5 @@
 {
-  "_comment": "Hand-picked channel list. Run: python3 tools/make_channels.py  -> writes channels.json (+ the copy bundled in the app). Every item here is public domain on the Internet Archive. Looney Tunes plays every original public-domain short as released, including ones with racist caricatures and wartime propaganda; later colorized or redrawn versions are skipped.",
+  "_comment": "Hand-picked channel list. Run: python3 tools/make_channels.py  -> writes channels.json (+ the copy bundled in the app). Every item here is public domain on the Internet Archive. Every channel plays the originals as released. Looney Tunes plays every original public-domain short as released, including ones with racist caricatures and wartime propaganda; later colorized or redrawn versions are skipped.",
   "epoch": "2026-01-01T00:00:00Z",
   "channels": [
     {
@@ -69,10 +69,26 @@
           "ia": "superman_destruction_inc"
         },
         {
-          "ia": "superman_the_man_of_steele"
+          "ia": "superman_underground_world"
         },
         {
-          "ia": "superman_underground_world"
+          "ia": "dom-6741japoteurssupermanepisode1"
+        },
+        {
+          "ia": "SupermanShowdown1942",
+          "title": "Superman: Showdown"
+        },
+        {
+          "ia": "superman_eleventh_hour"
+        },
+        {
+          "ia": "dom-6731mummystrikesnew"
+        },
+        {
+          "ia": "superman_jungle_drums"
+        },
+        {
+          "ia": "dom-6743secretagentsupermanepisode8"
         }
       ]
     },
@@ -160,6 +176,40 @@
         },
         {
           "ia": "Betty_Boop_More_Pep_1936"
+        },
+        {
+          "ia": "bb_ill_be_glad_when_youre_dead"
+        },
+        {
+          "ia": "bb_bamboo_isle"
+        },
+        {
+          "ia": "bb_big_boss"
+        },
+        {
+          "ia": "Betty_Boop_a_Language_All_My_Own_1935"
+        },
+        {
+          "ia": "Betty_Boop_for_President_1932"
+        },
+        {
+          "ia": "bb_minnie_the_moocher"
+        },
+        {
+          "ia": "bb_she_wronged_him_right"
+        },
+        {
+          "ia": "Betty_Boop_Is_My_Palm_Read_1932"
+        },
+        {
+          "ia": "Betty_Boops_Ker_Choo_1932"
+        },
+        {
+          "ia": "bb_poor_cinderella"
+        },
+        {
+          "ia": "BettyBoop-IHeared1932",
+          "title": "Betty Boop: I Heard"
         }
       ]
     },

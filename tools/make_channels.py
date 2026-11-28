@@ -64,7 +64,7 @@ def expand(source, meta):
         return []
     if not source.get("all") and not source.get("titles"):
         _, n, dur = files[0]
-        title = meta.get("metadata", {}).get("title") or source["ia"]
+        title = source.get("title") or meta.get("metadata", {}).get("title") or source["ia"]
         title = title[0] if isinstance(title, list) else title
         return [{"title": prefix + re.sub(r"\s+", " ", title).strip(), "url": url(source["ia"], n), "dur": dur}]
     best = {}
